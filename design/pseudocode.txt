@@ -1,43 +1,53 @@
 START
-    DISPLAY "Boda-boda Fare calculator"
 
-    INPUT distance 
+    DISPLAY "Boda-boda Fare Calculator"
+
+    INPUT distance
     INPUT passengers
     INPUT raining
 
-    IF distance <1 OR distance > 50 
-       DISPLAY "Invalid distance"
-       STOP
+    IF distance < 1 OR distance > 50 THEN
+        DISPLAY "Distance must be between 1 and 50 km."
+        STOP
+    END IF
 
-       END IF
-       IF passengers !=1 AND passengers ! = 2
-          DISPLAY "Invalid rain input"
-          STOP
-       END IF
+    IF passengers != 1 AND passengers != 2 THEN
+        DISPLAY "Number of passengers must be 1 or 2."
+        STOP
+    END IF
 
-       IF raining ! = 0 AND raining ! = 1
-          DISPLAY "Invalid rain input" 
-          STOP
-        END IF
+    IF raining != 0 AND raining != 1 THEN
+        DISPLAY "Raining must be 1 (Yes) or 0 (No)."
+        STOP
+    END IF
 
-        IF distance >=1 AND distance <= 4
-            fare =2500
-        ELSE IF distance  >=5 AND distance <=12
-             fare =5000
-        ELSE
-            fare = 9000
-        END IF
+    IF distance >= 1 AND distance <= 4 THEN
+        bandFare = 2500
+    ELSE IF distance >= 5 AND distance <= 12 THEN
+        bandFare = 5000
+    ELSE
+        bandFare = 9000
+    END IF
 
-        IF passengers ==2
-           fare = fare *2
-        END IF
+    passengerFare = bandFare * passengers
 
-        IF raining ==1
-           totalFare = fare + 10000
-        ELSE 
-            totalFare = fare
-        END IF
+    IF raining == 1 THEN
+        rainSurcharge = 1000
+    ELSE
+        rainSurcharge = 0
+    END IF
 
-        DISPLAY totalFare
-        PRINT receipt
-    STOP
+    totalFare = passengerFare + rainSurcharge
+
+    DISPLAY "----- FARE RECEIPT -----"
+    DISPLAY "Receipt No: G19-001"
+    DISPLAY "Distance: ", distance, " km"
+    DISPLAY "Passengers: ", passengers
+    DISPLAY "Band fare: UGX ", bandFare
+    DISPLAY "Passenger fare: UGX ", passengerFare
+    DISPLAY "Rain surcharge: UGX ", rainSurcharge
+    DISPLAY "Total fare: UGX ", totalFare
+    DISPLAY "Thank you for using our service."
+
+STOP
+           
