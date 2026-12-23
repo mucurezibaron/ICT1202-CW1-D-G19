@@ -1,0 +1,57 @@
+ICT1202 CW1 - G19
+Case 4, Version D: Boda-boda Fare Calculator
+Client: Chairperson of boda-boda stage, Nyamukana
+Date of interview: 23rd December, 2026
+
+1. PROBLEM
+Passengers and riders argue about fare because it depends on distance, number of passengers and whether it is raining.
+The stage needs a standard calculator that prints a slip.
+
+2. CURRENT SYSTEM (Manual)
+Rider estimates fare by talking. No slip is given.
+
+3. RULES FROM TEST-DATA SHEET (Version D)
+Short band: 1 to 4 km = UGX 2500 for one passenger
+Medium band: 5 to 12 km = UGX 5000 for one passenger
+Long band: 13 to 50 km = UGX 9000 for one passenger
+Two passengers: Band fare * 2
+(1 passenger = x1, 2 passengers = x2)
+Rain surcharge: UGX 1000 added ONCE per trip when raining
+Total = Fare for passengers + Rain surcharge
+
+IPO TABLE
+INPUT (ask in this order)	
+Distance (km) - whole number 1 to 50		
+Number of passengers - 1 or 2 only		
+Raining - 1 = yes, 0 = no		
+PROCESS	
+Check distance: if <1 or >50, Reject
+Check passengers: if not 1 or 2, Reject	
+Check raining: if not 1 or 0, Reject
+Find band fare from distance	
+Fare for passengers = Band fare * Passengers	
+if raining =1, Rain surcharge = 1000, else 0	
+Total = Fare for passengers + Rain surcharge	
+
+OUTPUT - Slip must show:
+Band fare (One passenger)
+Fare for passengers
+Rain surcharge
+Total fare
+EXTENSION 1: Receipt No: G19-001
+EXTENSION 2: Thank you message
+
+5. INVALID INPUT
+Distance 0 or 51+, "Distance must be a whole number from 1 to 50 km."
+No slip is printed.
+Passengers 0, 2+, "Number of passengers must be 1 or 2."
+No slip is printed.
+Raining 2+, "Raining must be 1 or 0."
+No slip is printed
+
+6. WORKED EXAMPLES (from test sheet)
+Row 0: 4km, 1, 0 -> 2500 + 0 = 2500
+Row 2: 12km, 2, 0 -> 5000 * 2 = 10000
+Row 3: 13km, 1, 1 -> 9000 + 1000 = 10000
+Row 4: 4km, 2, 1 -> 2500 * 2 + 1000 =6000
+Row 5: 50km, 2,1 -> 9000 * 2 + 1000 = 19000
