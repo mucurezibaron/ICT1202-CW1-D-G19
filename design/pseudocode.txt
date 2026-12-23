@@ -1,1 +1,43 @@
+START
+    DISPLAY "Boda-boda Fare calculator"
 
+    INPUT distance 
+    INPUT passengers
+    INPUT raining
+
+    IF distance <1 OR distance > 50 
+       DISPLAY "Invalid distance"
+       STOP
+
+       END IF
+       IF passengers !=1 AND passengers ! = 2
+          DISPLAY "Invalid rain input"
+          STOP
+       END IF
+
+       IF raining ! = 0 AND raining ! = 1
+          DISPLAY "Invalid rain input" 
+          STOP
+        END IF
+
+        IF distance >=1 AND distance <= 4
+            fare =2500
+        ELSE IF distance  >=5 AND distance <=12
+             fare =5000
+        ELSE
+            fare = 9000
+        END IF
+
+        IF passengers ==2
+           fare = fare *2
+        END IF
+
+        IF raining ==1
+           totalFare = fare + 10000
+        ELSE 
+            totalFare = fare
+        END IF
+
+        DISPLAY totalFare
+        PRINT receipt
+    STOP
