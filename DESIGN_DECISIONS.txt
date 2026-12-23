@@ -1,1 +1,46 @@
+ICT1202 COURSEWORK ONE – GROUP G19
+BODA-BODA FARE CALCULATOR
+VERSION D
 
+DESIGN DECISIONS
+
+1. DISTANCE INPUT
+   Decision: The program will accept whole-number distances from 1 to 50 kilometres.
+   Reason: The fare categories provided in the test data are based on distances within this range. Invalid distances will be rejected.
+
+2. PASSENGER LIMIT
+   Decision: The program will accept either one or two passengers.
+   Reason: The provided fare rules only define charges for one or two passengers.
+
+3. FARE CATEGORIES
+   Decision: The program will use three distance bands:
+
+- Short distance: 1–4 km = UGX 2,500
+- Medium distance: 5–12 km = UGX 5,000
+- Long distance: 13–50 km = UGX 9,000
+
+Reason: Using fixed distance bands ensures consistent fare calculations.
+
+4. TWO-PASSENGER CALCULATION
+   Decision: When there are two passengers, the band fare will be multiplied by two.
+   Reason: The fare rules require each passenger to pay the applicable band fare.
+
+5. RAIN SURCHARGE
+   Decision: A surcharge of UGX 1,000 will be added once per trip when it is raining.
+   Reason: This follows the provided fare rules and avoids charging the rain surcharge separately for each passenger.
+
+6. INPUT VALIDATION
+   Decision: The program will validate distance, passenger number and rain input before calculating the fare.
+   Reason: This prevents invalid entries from producing incorrect fare receipts.
+
+7. FARE RECEIPT
+   Decision: The program will display the band fare, passenger fare, rain surcharge and total fare.
+   Reason: A detailed receipt makes the calculation transparent to both the passenger and rider.
+
+8. RECEIPT IDENTIFICATION
+   Decision: The group will include a receipt number as an extension.
+   Reason: A receipt number helps identify individual fare transactions.
+
+9. THANK-YOU MESSAGE
+   Decision: The program will display a thank-you message after generating the receipt.
+   Reason: This improves the user experience.
