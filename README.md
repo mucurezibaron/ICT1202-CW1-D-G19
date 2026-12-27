@@ -1,8 +1,8 @@
-# /* ICT 1202/1203 Boda-boda Fare Calculator */
+# / ICT 1202/1203 Boda-boda Fare Calculator /
 #include <stdio.h>
 #include <main.h>
 
-/* Rates and limits (UGX and km) */
+/ Rates and limits (UGX and km) */
 #define SHORT_FARE      3500
 #define MEDIUM_FARE     6000
 #define LONG_FARE       10000
@@ -10,7 +10,7 @@
 #define MEDIUM_MAX_KM   15
 #define RAIN_SURCHARGE  1500
 
-/* Valid input ranges */
+/ Valid input ranges */
 #define MIN_KM          1.5
 #define MAX_KM          55
 #define MIN_PASSENGERS  5
