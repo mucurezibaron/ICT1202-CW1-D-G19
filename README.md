@@ -3,18 +3,18 @@
 #include <main.h>
 
 /* Rates and limits (UGX and km) */
-#define SHORT_FARE      2500
-#define MEDIUM_FARE     5000
-#define LONG_FARE       9000
-#define SHORT_MAX_KM    4
-#define MEDIUM_MAX_KM   12
-#define RAIN_SURCHARGE  1000
+#define SHORT_FARE      3500
+#define MEDIUM_FARE     6000
+#define LONG_FARE       10000
+#define SHORT_MAX_KM    5
+#define MEDIUM_MAX_KM   15
+#define RAIN_SURCHARGE  1500
 
 /* Valid input ranges */
-#define MIN_KM          1
-#define MAX_KM          50
-#define MIN_PASSENGERS  1
-#define MAX_PASSENGERS  2
+#define MIN_KM          1.5
+#define MAX_KM          55
+#define MIN_PASSENGERS  5
+#define MAX_PASSENGERS  10
 
 int main(void)
 {
