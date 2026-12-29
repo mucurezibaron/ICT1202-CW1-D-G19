@@ -1,99 +1,107 @@
-ICT1202 COURSEWORK ONE – GROUP G19
-BODA-BODA FARE CALCULATOR
-VERSION D
+ICT 10202 COURSEWORK – GROUP 19
+
+PROJECT: BODA BODA FARE CALCULATOR
 
 DESIGN DECISIONS
 
-1. DISTANCE INPUT
-   Decision: The program will accept whole-number distances from 1 to 50 kilometres.
-   Reason: The fare categories provided in the test data are based on distances within this range. Invalid distances will be rejected.FARE BREAKDOWN
+1. VALIDATION
+
+Decision: Distance must be validated before calculating.
+
+Reason: Prevents invalid distances, e.g. 0, negative, or above 50 km, from giving a wrong fare.
+
+2. RAIN SURCHARGE
+
+Decision: Add a rain surcharge when it is raining.
+
+Reason: Rain makes the trip harder/slower, so the fare increases.
+
+3. DESIGN BEFORE CODE
+
+Decision: Analysis, pseudocode, and flowchart must match the code.
+
+Reason: The code is just translating the design, so all fare bands, validation, and calculations stay the same everywhere.
+
+4. PROJECT STRUCTURE
+
+Decision: The project will be organised into separate folders:
+
+* design/ for analysis, pseudocode, and flowchart.
+* src/ for code.
+* tests/ for testing.
+* screenshots/ for proof it works.
+
+Reason: Keeps design, code, and evidence separate and easy for the lecturer to check.
+
+5. RECEIPT IDENTIFICATION
+
+Decision: The group will include a receipt number as an extension.
+
+Reason: A receipt number helps identify individual fare transactions.
+
+6. THANK-YOU MESSAGE
+
+Decision: The program will display a thank-you message after generating the receipt.
+
+Reason: This improves the user experience.
+
+7. FARE BREAKDOWN
 
 Decision: The program will display a breakdown of the fare, including the base fare, distance charge, and any rain surcharge.
 
 Reason: This helps passengers understand how the final fare was calculated.
 
-
-CURRENCY
+8. CURRENCY
 
 Decision: All fares will be calculated and displayed in Uganda Shillings (UGX).
 
 Reason: This makes the system suitable for local boda boda transportation services in Uganda.
 
-
-MINIMUM FARE
+9. MINIMUM FARE
 
 Decision: The program will set a minimum fare for short-distance journeys.
 
 Reason: This ensures that the rider receives a reasonable payment even for short trips.
 
-
-INPUT VALIDATION
+10. INPUT VALIDATION
 
 Decision: The program will check all user inputs before performing calculations.
 
 Reason: This prevents invalid entries from affecting the final fare.
 
-
-ERROR HANDLING
+11. ERROR HANDLING
 
 Decision: The program will display clear error messages whenever the user enters invalid information.
 
 Reason: This helps users identify and correct mistakes easily.
 
-
-FARE CALCULATION
+12. FARE CALCULATION
 
 Decision: The fare will be calculated using a base fare, distance travelled, and any applicable rain surcharge.
 
 Reason: This ensures that the fare is calculated consistently and fairly.
 
-
-RECEIPT DETAILS
+13. RECEIPT DETAILS
 
 Decision: The receipt will display the receipt number, distance travelled, calculated fare, and total amount payable.
 
 Reason: This provides a clear record of each fare transaction.
 
+14. FARE DISPLAY
 
-PROGRAM TERMINATION
+Decision: The program will display the final calculated fare clearly in Uganda Shillings (UGX).
+
+Reason: This makes it easy for passengers and boda boda riders to understand the amount to be paid.
+
+15. TESTING
+
+Decision: The program will be tested using different distances, including short and long journeys, and both rainy and normal weather conditions.
+
+Reason: This helps identify errors and ensures that the calculator produces correct results.
+
+16. PROGRAM TERMINATION
 
 Decision: The program will end after displaying the fare receipt and thank-you message.
 
 Reason: This ensures that the program completes its operations properly.
 
-2. PASSENGER LIMIT
-   Decision: The program will accept either one or two passengers.
-   Reason: The provided fare rules only define charges for one or two passengers.
-
-3. FARE CATEGORIES
-   Decision: The program will use three distance bands:
-
-- Short distance: 1–4 km = UGX 2,500
-- Medium distance: 5–12 km = UGX 5,000
-- Long distance: 13–50 km = UGX 9,000
-
-Reason: Using fixed distance bands ensures consistent fare calculations.
-
-4. TWO-PASSENGER CALCULATION
-   Decision: When there are two passengers, the band fare will be multiplied by two.
-   Reason: The fare rules require each passenger to pay the applicable band fare.
-
-5. RAIN SURCHARGE
-   Decision: A surcharge of UGX 1,000 will be added once per trip when it is raining.
-   Reason: This follows the provided fare rules and avoids charging the rain surcharge separately for each passenger.
-
-6. INPUT VALIDATION
-   Decision: The program will validate distance, passenger number and rain input before calculating the fare.
-   Reason: This prevents invalid entries from producing incorrect fare receipts.
-
-7. FARE RECEIPT
-   Decision: The program will display the band fare, passenger fare, rain surcharge and total fare.
-   Reason: A detailed receipt makes the calculation transparent to both the passenger and rider.
-
-8. RECEIPT IDENTIFICATION
-   Decision: The group will include a receipt number as an extension.
-   Reason: A receipt number helps identify individual fare transactions.
-
-9. THANK-YOU MESSAGE
-   Decision: The program will display a thank-you message after generating the receipt.
-   Reason: This improves the user experience.
