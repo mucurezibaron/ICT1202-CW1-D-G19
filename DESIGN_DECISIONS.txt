@@ -6,7 +6,60 @@ DESIGN DECISIONS
 
 1. DISTANCE INPUT
    Decision: The program will accept whole-number distances from 1 to 50 kilometres.
-   Reason: The fare categories provided in the test data are based on distances within this range. Invalid distances will be rejected.
+   Reason: The fare categories provided in the test data are based on distances within this range. Invalid distances will be rejected.FARE BREAKDOWN
+
+Decision: The program will display a breakdown of the fare, including the base fare, distance charge, and any rain surcharge.
+
+Reason: This helps passengers understand how the final fare was calculated.
+
+
+CURRENCY
+
+Decision: All fares will be calculated and displayed in Uganda Shillings (UGX).
+
+Reason: This makes the system suitable for local boda boda transportation services in Uganda.
+
+
+MINIMUM FARE
+
+Decision: The program will set a minimum fare for short-distance journeys.
+
+Reason: This ensures that the rider receives a reasonable payment even for short trips.
+
+
+INPUT VALIDATION
+
+Decision: The program will check all user inputs before performing calculations.
+
+Reason: This prevents invalid entries from affecting the final fare.
+
+
+ERROR HANDLING
+
+Decision: The program will display clear error messages whenever the user enters invalid information.
+
+Reason: This helps users identify and correct mistakes easily.
+
+
+FARE CALCULATION
+
+Decision: The fare will be calculated using a base fare, distance travelled, and any applicable rain surcharge.
+
+Reason: This ensures that the fare is calculated consistently and fairly.
+
+
+RECEIPT DETAILS
+
+Decision: The receipt will display the receipt number, distance travelled, calculated fare, and total amount payable.
+
+Reason: This provides a clear record of each fare transaction.
+
+
+PROGRAM TERMINATION
+
+Decision: The program will end after displaying the fare receipt and thank-you message.
+
+Reason: This ensures that the program completes its operations properly.
 
 2. PASSENGER LIMIT
    Decision: The program will accept either one or two passengers.
