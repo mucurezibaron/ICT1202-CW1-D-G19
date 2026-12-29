@@ -6,13 +6,12 @@ WHAT I CONTRIBUTED
  I Tested to ensure the code are functioning correctly.
  I Checked the program out puts to confirm that they produced expected results.
  Testing helped me identify made and corrected them.
- 
- EVIDENCE PROVIDED
+  EVIDENCE PROVIDED
    TEST 1-6000.jpeg
    TEST 2-9000.jpeg
    TEST 3-invalid.jpeg
-
-  MY MAIN COMMITS
- Tested the program and verified its functionality.
- Captured screenshots showing the program outputs
-Documented testing results and identified errors
+ MY MAIN COMMITS
+ taking screenshots -576b686
+ parents-3162c0b
+ implement boda boda fare pseudocode-22ae258
+ parents-aae87a8
