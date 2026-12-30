@@ -1,67 +1,31 @@
-# / ICT 1202/1203 Boda-boda Fare Calculator /
-#include <stdio.h>
-#include <main.h>
+Case 4: Boda-boda Fare Calculator
+Version: D
 
-/ Rates and limits (UGX and km) */
-#define SHORT_FARE      3500
-#define MEDIUM_FARE     6000
-#define LONG_FARE       10000
-#define SHORT_MAX_KM    5
-#define MEDIUM_MAX_KM   15
-#define RAIN_SURCHARGE  1500
+Client: Chairperson, Nyamukana 
 
-/ Valid input ranges */
-#define MIN_KM          1.5
-#define MAX_KM          55
-#define MIN_PASSENGERS  5
-#define MAX_PASSENGERS  10
+Members 
+Names                                       Registration Numbers.                         Role 
+1. MUCUREZI BARON                     VU-BSF-2607-1787-DAY           Created repository, invited members, Analysis, and Coding 
+2. MUSONI FAVOUR LONGIDO              VU-BSF-2607-3117-DAY.           Pseudocode, Decisions 
+3. MIREMBE JACKIELINE.                VU-BBC-2607-2478-DAY.          Pseudocode, Testing, Screenshots 
+4. NANTUME ANITAH.                    VU-BBC-2607-2202-DAY
+6. APIO IMMACULATE                    VU-BBC-2607-5600-DAY            README..md
+7. SSEMUJU HUZAIFAH.                  VU-BSF-2607-2107-DAY.           Decisions 
+8. NICOLE NAMIGADDE.                  VU-BBC-2607-1273-DAY
+9. NAGUJJA ESTHER FAVOUR.             VU-BBC-2507-1246-DAY
+10. MAJARA RAYMOND.                   VU-BCS-2607-4390-DAY
+11. AGUMA BOB                         VU-DIT-2607-2001-DAY
+What the Program Does
+Calculates boda-boda fare based on distance and rules agreed with the client.
 
-int main(void)
-{
-    int distance, passengers, raining;
-    int bandFare, passengerFare, rainFee, total;
+Folders
+-  src/ -  C code (main.c)
+- design/ - Analysis, pseudocode and flowchart
+- testing - screenshots 
+- contributions - Each member's contribution file
+-  DESIGN_DECISIONS.txt -  Group design decisions
 
-    printf("Enter distance (km): ");
-    if (scanf("%d", &distance) != 1 || distance < MIN_KM || distance > MAX_KM) {
-        printf("\nRejected: Distance must be a whole number from 1 to 50 km.\n");
-        return 1;
-    }
+ How to Run
+gcc src/main.c -o boda_fare
 
-    printf("Enter number of passengers (1 or 2): ");
-    if (scanf("%d", &passengers) != 1 ||
-        passengers < MIN_PASSENGERS || passengers > MAX_PASSENGERS) {
-        printf("\nRejected: Number of passengers must be 1 or 2.\n");
-        return 1;
-    }
 
-    printf("Is it raining? (1 = yes, 0 = no): ");
-    if (scanf("%d", &raining) != 1 || (raining != 0 && raining != 1)) {
-        printf("\nRejected: Raining must be 1 (yes) or 0 (no).\n");
-        return 1;
-    }
-
-    /* Fare for one passenger, by distance band */
-    if (distance <= SHORT_MAX_KM) {
-        bandFare = SHORT_FARE;
-    } else if (distance <= MEDIUM_MAX_KM) {
-        bandFare = MEDIUM_FARE;
-    } else {
-        bandFare = LONG_FARE;
-    }
-
-    /* The band fare is multiplied by passengers; the surcharge is not */
-    passengerFare = bandFare * passengers;
-    rainFee = raining ? RAIN_SURCHARGE : 0;
-    total = passengerFare + rainFee;
-
-    printf("\n======== BODA-BODA FARE SLIP ========\n");
-    printf("Distance                  : %d km\n", distance);
-    printf("Passengers                : %d\n", passengers);
-    printf("Raining                   : %s\n", raining ? "Yes" : "No");
-    printf("Band fare (one passenger) : UGX %d\n", bandFare);
-    printf("Fare for passengers       : UGX %d\n", passengerFare);
-    printf("Rain surcharge            : UGX %d\n", rainFee);
-    printf("Total fare                : UGX %d\n", total);
-    printf("=====================================\n");
-    return 0;
-}
