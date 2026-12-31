@@ -1,0 +1,8 @@
+Name:           Apio Immaculate
+Reg. number:    VU-BBC-2607-5600-DAY
+Role:           README..md
+What I produced:
+  - Added the Case 4 boda-boda fare calculator code to the
+    repository (README.md). 
+My main commits (short commit IDs):
+  067d5fe  Add boda-boda fare calculator program
